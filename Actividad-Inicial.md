@@ -12,3 +12,8 @@ Se ejecutará el desarrollo de una súper computadora mediante equipos físicos 
 Su arquitectura esta basa en SOA (Arquitectura orientada a servicios), dado que su meta es aportar la flexibilidad mediante la automatización de infraestructuras y herramientas necesarias para ejecutar la creación de una súper computadora.
 Evidenciar físicamente el cómo se comporta una supercomputadora, mediante la estructura propuesta, y compararla con un solo clúster, con la finalidad el desempeño y la automatización de procesos.
 Anderson Rubio
+
+Propuesta 2:
+Desarrollar mediante maquinas virtuales el desempeño que tiene una supercomputadora, configurando un equipo como master y los demás como nodos, para brindar al master las fuerzas necesarias para ejecutar más eficientemente los procesos, los cuales usaran un sistema operativo basado en Linux, la arquitectura con la cual se desarrollaría seria SOA (Arquitectura orientada a servicios), la cual brindaría  la flexibilidad de la automatización de los procesos que ejecutan cada uno de los nodos al equipo Master, la metodología que se prende usar para el desarrollo de la supercomputadora es Scrum la cual nos brinda Spring de trabajos.
+Mediante la demostración de la virtualización de las maquinas evidenciamos como se le pueden dar recursos a un equipo master para mejorar el desempeño de una máquina.
+Tatiana Pinzon
