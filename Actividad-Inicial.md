@@ -4,7 +4,7 @@ Aportes que realiza a la asignatura
 
 Brayam Duran 
 
-Interconectar por medio de una infraestructura de redes una súper computadora la cual es el servidor y de ahí distribuya servicios y datos de información entre sí. 
+Interconectar por medio de una infraestructura de redes una súper computadora la cual sirva de servidor y de ahí distribuya servicios y datos distribuidamente con el fin de consumir servicios simultáneamente el primer servicio lo consumimos por medio de active directory administrar los servicios de inicio de sesión de los usuarios de la red, adicional mapear unidades de red a si poder compartir archivos en ellas asignándole una ruta especifica a esos datos, servicios de impresión, regulador de cargas de red y adicional servicios de copia de seguridad simultaneas completas y incremental. 
 
 
 Propuesta 1:
