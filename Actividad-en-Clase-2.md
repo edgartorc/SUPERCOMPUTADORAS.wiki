@@ -32,7 +32,7 @@ Windows.
 
 
 Términos
-Lenguajes de programación paralela
+** Lenguajes de programación paralela  **
 Existen varios lenguajes de programación paralela, sobresaliendo de estos MPI(Message Passing Interface) y PVM(Parallel Virtual Machine), por ser uno de los estándares más aceptados.
 
 * MPI (Message Passing Interface) consiste de una biblioteca estándar para programación paralela en el modelo de intercambio de mensajes. En este estándar se han incluido los aspectos más relevantes de otras bibliotecas de programación paralela.
