@@ -41,12 +41,12 @@ Existen varios lenguajes de programación paralela, sobresaliendo de estos MPI(M
 
 * Características de OpenMosix
 --Pros de OpenMosix:
-No se requieren paquetes extra.
-No son necesarias modificaciones en el código.
+*No se requieren paquetes extra.
+*No son necesarias modificaciones en el código.
 
 --Contras de OpenMosix:
-Es dependiente del kernel.
-No migra todos los procesos siempre, tiene limitaciones de funcionamiento.
+*Es dependiente del kernel.
+*No migra todos los procesos siempre, tiene limitaciones de funcionamiento.
 Problemas con memoria compartida.
 
 Además los procesos con múltiples threads (hilos) no ganan demasiada eficiencia. Tampoco se obtiene mucha mejora cuando se ejecuta un solo proceso, como por ejemplo un navegador web.
