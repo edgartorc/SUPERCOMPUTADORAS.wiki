@@ -40,6 +40,7 @@ Existen varios lenguajes de programación paralela, sobresaliendo de estos MPI(M
 * OpenMosix es un parche (patch) al kernel de Linux que proporciona compatibilidad con el estándar de Linux versión 2.4
 
 * Características de OpenMosix
+
 --Pros de OpenMosix:
 *No se requieren paquetes extra.
 *No son necesarias modificaciones en el código.
